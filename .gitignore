@@ -1,0 +1,112 @@
+# ===== Core build outputs =====
+target/
+**/target/
+build/
+**/build/
+out/
+
+# ===== Maven wrapper (KEEP tracked) =====
+# Keep mvnw + wrapper JAR in repo for reproducible builds
+#! do not ignore:
+#! .mvn/wrapper/maven-wrapper.jar
+#! mvnw
+#! mvnw.cmd
+
+# ===== Gradle (if any submodule uses it) =====
+.gradle/
+*.gradle*
+!gradle-wrapper.jar
+
+# ===== Logs / temp =====
+*.log
+*.tmp
+*.swp
+*.swo
+*.orig
+hs_err_pid*
+replay_pid*
+tmp/
+.temp/
+.cache/
+**/.attach_pid*
+
+# ===== OS cruft =====
+.DS_Store
+Thumbs.db
+
+# ===== IDEs =====
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+.run/
+# VS Code
+.vscode/
+*.code-workspace
+# STS / Eclipse
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ===== Coverage / reports =====
+.coverage
+coverage/
+.site/
+jacoco.exec
+**/jacoco/**
+**/surefire-reports/**
+**/failsafe-reports/**
+/.scannerwork/
+
+# ===== Secrets & local configs (DO NOT COMMIT REAL SECRETS) =====
+.env
+*.env
+!.env.example
+.env.*.local
+.env.localbackup
+*.local
+*.secret
+*.keystore
+*.jks
+*.p12
+*.pem
+*.crt
+*.key
+*.csr
+*.der
+.npmrc
+.yarnrc
+.gcloud/
+.secrets/
+secrets/
+
+# Spring config overrides (keep examples only)
+application-local.properties
+application-local.yml
+application-*.local.properties
+application-*.local.yml
+
+# ===== Docker / Compose artifacts =====
+docker-data/
+.docker/
+**/*.pid
+
+# ===== Node (if have embedded UI in modules) =====
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+package-lock.json
+.dist/
+.next/
